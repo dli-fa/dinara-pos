@@ -1,7 +1,7 @@
 {
-  "name": "Dinara Caffe POS",
-  "short_name": "Dinara POS",
-  "description": "Aplikasi Kasir, Member Stamp & Laporan Dinara Caffe",
+  "name": "Kedai Dinara POS",
+  "short_name": "Kedai Dinara",
+  "description": "Aplikasi Kasir, Member Stamp & Laporan Kedai Dinara",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
