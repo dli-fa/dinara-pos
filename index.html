@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>Kedai Dinara POS</title>
+  <meta name="theme-color" content="#f43f5e">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Kedai Dinara">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/png" href="./icon-512.png">
+  <link rel="apple-touch-icon" href="./icon-512.png">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { width: 100%; height: 100%; height: 100dvh; overflow: hidden; background: #fff8f2; }
+    #appFrame { position: fixed; inset: 0; width: 100%; height: 100%; height: 100dvh; border: 0; background: #fff8f2; }
+  </style>
+</head>
+<body>
+  <iframe
+    id="appFrame"
+    src="https://script.google.com/macros/s/AKfycbxsDVvd0a6raUde3_LGaevo5raSVG76fnMPZHIXqiUSFGTEzQN6E-kr2_r6N5RqBoou/exec"
+    title="Kedai Dinara POS"
+    allow="clipboard-write; camera">
+  </iframe>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('./sw.js').catch(() => {});
+    }
+  </script>
+</body>
+</html>
