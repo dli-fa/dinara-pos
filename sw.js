@@ -1,4 +1,4 @@
-const CACHE_NAME = 'kedai-dinara-shell-v3';
+const CACHE_NAME = 'kedai-dinara-shell-v4';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
